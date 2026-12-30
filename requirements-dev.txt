@@ -1,0 +1,4 @@
+# Dodatkowo: przygotowanie danych z Zenodo i testy
+-r requirements.txt
+awkward==2.16.0
+pytest==9.2.0

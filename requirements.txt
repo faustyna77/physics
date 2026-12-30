@@ -1,0 +1,8 @@
+# Aplikacja, trening i eksperymenty. Na Linuksie (Streamlit Cloud) wybierana jest lżejsza wersja torch bez CUDA.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+streamlit==1.69.0
+plotly==7.3.0
+numpy==2.6.0
+pandas==3.1.2
+pyarrow==26.0.1

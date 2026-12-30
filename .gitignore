@@ -3,3 +3,15 @@
 
 # Ada Library Information
 *.ali
+
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Dane surowe i pośrednie (odtwarzalne: python -m src.dataset)
+data/raw/
+data/processed/parts/
+data/download.log
